@@ -1,0 +1,1 @@
+Build the best roguelike deckbuilder game for the make.fun bounty: original, complete, keyboard and mouse, static files under game/, main.ts hands in game/ + screenshots/ + dossier.json via vendor/makefun-game.ts. A deck, a hand, an energy counter, enemies with intents, and a map of rooms that ends a run — shown in 3-4 screenshots of the game itself.
